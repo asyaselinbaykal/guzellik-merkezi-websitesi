@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html class="light" lang="tr">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Estetik Merkezi - Hizmetlerimiz</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ecb613",
+                        "background-light": "#fcfbf8",
+                        "background-dark": "#221d10",
+                        "text-light": "#1b180d",
+                        "text-dark": "#f3f0e7",
+                        "subtle-light": "#9a864c",
+                        "subtle-dark": "#9a864c",
+                        "surface-light": "#f3f0e7",
+                        "surface-dark": "#2a2416"
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "0.75rem",
+                        "xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings:
+                'FILL'0,
+                'wght'400,
+                'GRAD'0,
+                'opsz'24
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+    <div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden"
+        style='font-family: Manrope, "Noto Sans", sans-serif;'>
+        <div class="layout-container flex h-full grow flex-col">
+            <div class="px-4 md:px-10 lg:px-20 xl:px-40 flex flex-1 justify-center py-5">
+                <div class="layout-content-container flex flex-col max-w-7xl flex-1">
+                    <header
+                        class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#e7e1cf] dark:border-b-[#3a3529] px-10 py-3">
+                        <div class="flex items-center gap-4 text-[#1b180d] dark:text-white">
+                            <a href="index.html">
+                                <img src="assets/images/asb-klinik-logo.png.png" alt="ASB Klinik"
+                                    style="width:200px;height:auto;" />
+                            </a>
+                        </div>
+                        <div class="flex flex-1 justify-end gap-8">
+                            <div class="flex items-center gap-9">
+                                <a class="text-[#1b180d] dark:text-white text-sm font-medium leading-normal"
+                                    href="index.html">Anasayfa</a>
+                                <a class="text-[#1b180d] dark:text-white text-sm font-medium leading-normal"
+                                    href="hakkimizda.html">Hakkımızda</a>
+                                <a class="text-primary text-sm font-bold leading-normal"
+                                    href="hizmetlerimiz.html">Hizmetler</a>
+                                <a class="text-[#1b180d] dark:text-white text-sm font-medium leading-normal"
+                                    href="galeri.html">Galeri</a>
+                                <a class="text-[#1b180d] dark:text-white text-sm font-medium leading-normal"
+                                    href="ekibimiz.html">Ekibimiz</a>
+                                <a class="text-[#1b180d] dark:text-white text-sm font-medium leading-normal"
+                                    href="islem-sonrasi-oneriler.html">İşlem Sonrası</a>
+                                <a class="text-[#1b180d] dark:text-white text-sm font-medium leading-normal"
+                                    href="iletisim.html">İletişim</a>
+                            </div>
+                            <button
+                                class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-[#1b180d] dark:text-white text-sm font-bold leading-normal tracking-[0.015em]">
+                                <span class="truncate">Randevu Al</span>
+                            </button>
+                        </div>
+                    </header>
+                    <main class="flex-1">
+                        <div class="flex flex-wrap justify-between gap-3 p-4 py-12">
+                            <div class="flex min-w-72 flex-col gap-3">
+                                <p
+                                    class="text-text-light dark:text-text-dark text-5xl font-black leading-tight tracking-[-0.033em]">
+                                    Hizmetlerimiz</p>
+                                <p class="text-subtle-light dark:text-subtle-dark text-base font-normal leading-normal">
+                                    Size özel medikal estetik çözümlerimizle tanışın. Güzelliğinize güzellik katmak için
+                                    en son teknolojileri ve uzman ekibimizi bir araya getirdik.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="flex gap-3 p-3 flex-wrap pr-4">
+                            <div
+                                class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-primary pl-4 pr-4 cursor-pointer">
+                                <p class="text-text-light text-sm font-bold leading-normal">Tümü</p>
+                            </div>
+                            <div
+                                class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-surface-light dark:bg-surface-dark pl-4 pr-4 cursor-pointer hover:bg-primary/20 dark:hover:bg-primary/20 transition-colors">
+                                <p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal">
+                                    Medikal Estetik</p>
+                            </div>
+                            <div
+                                class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-surface-light dark:bg-surface-dark pl-4 pr-4 cursor-pointer hover:bg-primary/20 dark:hover:bg-primary/20 transition-colors">
+                                <p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal">Cilt
+                                    Bakımı</p>
+                            </div>
+                            <div
+                                class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-surface-light dark:bg-surface-dark pl-4 pr-4 cursor-pointer hover:bg-primary/20 dark:hover:bg-primary/20 transition-colors">
+                                <p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal">Vücut
+                                    Şekillendirme</p>
+                            </div>
+                            <div
+                                class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-surface-light dark:bg-surface-dark pl-4 pr-4 cursor-pointer hover:bg-primary/20 dark:hover:bg-primary/20 transition-colors">
+                                <p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal">Lazer
+                                    Epilasyon</p>
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 p-4">
+                            <div
+                                class="flex flex-col gap-3 pb-3 group rounded-lg overflow-hidden transform hover:-translate-y-1 transition-transform duration-300 ease-in-out shadow-sm hover:shadow-xl bg-background-light dark:bg-surface-dark">
+                                <div
+                                    class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-t-lg overflow-hidden">
+                                    <div class="w-full h-full bg-center bg-no-repeat bg-cover group-hover:scale-105 transition-transform duration-300"
+                                        data-alt="Serene face treatment"
+                                        style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD5xFicMxCXkcxSs_w0mzbgsOt_-DGcT4CFmccyRtMZbowCDF5c9wHje1-xTU-No0saxgY2QKXKbpYIBa1Yc_XGqVjJbYtl-PzuEo0kYQz-zjvV7r-R8xTFgPut5gmM391wZVUxUYajiUVokkfy2ab_fEzOdRsVv-600cdEaLcgwDGRev9QqpwEFW9xHSEOj8KApxdxDVL9WtcwoifHIhBDIBUvgV05fLjngbgqWYwN85HH4J1TwBTQxSsOf6irDWTYf-dTByP99Dk");'>
+                                    </div>
+                                </div>
+                                <div class="p-4 flex flex-col flex-1">
+                                    <p class="text-text-light dark:text-text-dark text-lg font-bold leading-normal">
+                                        HydraFacial Cilt Bakımı</p>
+                                    <p
+                                        class="text-subtle-light dark:text-subtle-dark text-sm font-normal leading-normal mt-1 flex-1">
+                                        Cildinizi derinlemesine temizleyen, nemlendiren ve yenileyen bir bakım.</p>
+                                    <button
+                                        class="mt-4 text-primary text-sm font-bold leading-normal self-start hover:underline">Detaylı
+                                        Bilgi</button>
+                                </div>
+                            </div>
+                            <div
+                                class="flex flex-col gap-3 pb-3 group rounded-lg overflow-hidden transform hover:-translate-y-1 transition-transform duration-300 ease-in-out shadow-sm hover:shadow-xl bg-background-light dark:bg-surface-dark">
+                                <div
+                                    class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-t-lg overflow-hidden">
+                                    <div class="w-full h-full bg-center bg-no-repeat bg-cover group-hover:scale-105 transition-transform duration-300"
+                                        data-alt="Facial contouring procedure"
+                                        style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAq6Iy-nAfTy_Ce5zdcw3M6_wkTP9_YMIYuNYQQ8C6ymdF6TpjJV3R0tnQMRvLiA6jq2-_Y4R00jdE0KtwkjwF0q5SX_fB13xCi-ECZw19UFjGW0CXMf-L8f2XH5_LxP_Y8iWhIJre_5ZiCMJjy-Pm_4joG_3264DacGpqfyFhFBh5nwIJbsIiacvbmYUsOy36fyxSIYOeixCW_m0vrtAvZvBRlmNGjnIZ2savY2Da6eA1M-S4F-gQkRtwtJM3ygYS7EcrNG7bh5Oc");'>
+                                    </div>
+                                </div>
+                                <div class="p-4 flex flex-col flex-1">
+                                    <p class="text-text-light dark:text-text-dark text-lg font-bold leading-normal">
+                                        Botoks &amp; Dolgu Uygulamaları</p>
+                                    <p
+                                        class="text-subtle-light dark:text-subtle-dark text-sm font-normal leading-normal mt-1 flex-1">
+                                        Kırışıklıkları azaltın ve yüz hatlarınızı belirginleştirin.</p>
+                                    <button
+                                        class="mt-4 text-primary text-sm font-bold leading-normal self-start hover:underline">Detaylı
+                                        Bilgi</button>
+                                </div>
+                            </div>
+                            <div
+                                class="flex flex-col gap-3 pb-3 group rounded-lg overflow-hidden transform hover:-translate-y-1 transition-transform duration-300 ease-in-out shadow-sm hover:shadow-xl bg-background-light dark:bg-surface-dark">
+                                <div
+                                    class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-t-lg overflow-hidden">
+                                    <div class="w-full h-full bg-center bg-no-repeat bg-cover group-hover:scale-105 transition-transform duration-300"
+                                        data-alt="Laser hair removal treatment"
+                                        style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCziIaslCXGZG6GDVyDvFaJyXnLPxVbA4kQUbwbC2OUMr5-3FmEkcTgYwpPX1dZVj5YfOiPgUHvJpPEo_Ml1MqQ4p2nw0KeH7pyvFyu3g4L_Y4e9eqn14G7JgwCC-LGd9XDMTNLPfStnMo264rPkyr8OqKRy_VItVLYoHVruEa12jvdn_5VSLixuGXBZR90ZAhez-058vKhYMaXOpPsnVJh1JGeqZxqZHPqf-chgE7UxWtgkD3VawIJa9u4jv9ANHVK9TA6uI17i1I");'>
+                                    </div>
+                                </div>
+                                <div class="p-4 flex flex-col flex-1">
+                                    <p class="text-text-light dark:text-text-dark text-lg font-bold leading-normal">
+                                        Lazer Epilasyon</p>
+                                    <p
+                                        class="text-subtle-light dark:text-subtle-dark text-sm font-normal leading-normal mt-1 flex-1">
+                                        İstenmeyen tüylerden kalıcı olarak kurtulun.</p>
+                                    <button
+                                        class="mt-4 text-primary text-sm font-bold leading-normal self-start hover:underline">Detaylı
+                                        Bilgi</button>
+                                </div>
+                            </div>
+                            <div
+                                class="flex flex-col gap-3 pb-3 group rounded-lg overflow-hidden transform hover:-translate-y-1 transition-transform duration-300 ease-in-out shadow-sm hover:shadow-xl bg-background-light dark:bg-surface-dark">
+                                <div
+                                    class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-t-lg overflow-hidden">
+                                    <div class="w-full h-full bg-center bg-no-repeat bg-cover group-hover:scale-105 transition-transform duration-300"
+                                        data-alt="Body sculpting technology"
+                                        style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD6O_5XE7jMVXJ3bMtij8-8bYZMMX_nnBOT4tHVD7FMlG1ibMC9tBynWG8knhH_jELlxmRFOEhgO1OxbdvP6JG6-1g0MXYKmD2jNGLL2k3HjTFy0sGxnbMtCHQZtnX0yBN6Huon0_PTaOTPosZhRzhmHnbpOthp1fe9JNCtgxtKC6j9fUoQmTWyhKzzsX__DsapLFRQE_h0l4V4SLMeZra0ppn4UXq8NnOtgWuUP4pirDNaM-LGYqgaU53XZjadP_6XwZrrrDb-cbE");'>
+                                    </div>
+                                </div>
+                                <div class="p-4 flex flex-col flex-1">
+                                    <p class="text-text-light dark:text-text-dark text-lg font-bold leading-normal">
+                                        Soğuk Lipoliz</p>
+                                    <p
+                                        class="text-subtle-light dark:text-subtle-dark text-sm font-normal leading-normal mt-1 flex-1">
+                                        Ameliyatsız bölgesel incelme ve vücut şekillendirme.</p>
+                                    <button
+                                        class="mt-4 text-primary text-sm font-bold leading-normal self-start hover:underline">Detaylı
+                                        Bilgi</button>
+                                </div>
+                            </div>
+                            <div
+                                class="flex flex-col gap-3 pb-3 group rounded-lg overflow-hidden transform hover:-translate-y-1 transition-transform duration-300 ease-in-out shadow-sm hover:shadow-xl bg-background-light dark:bg-surface-dark">
+                                <div
+                                    class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-t-lg overflow-hidden">
+                                    <div class="w-full h-full bg-center bg-no-repeat bg-cover group-hover:scale-105 transition-transform duration-300"
+                                        data-alt="Person getting a chemical peel"
+                                        style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC6EHxgt2zs1CCIVpmVEfhdHepmgxRvxCmgjM4lvRpDJ8bPexwrwmU5wPeVQNsrRFCMNyOq6v-T2pdR7blLOQXXUBaZlcJ7mNlEyrWaFyg1QiOHYpPaLZ72YERBS7wBRrRUiyNbSznmvXBUJIIint3fsN68miUPedu5zfv5gSmYdYVDzD1eQwxGAcbuv0quxgwGkhOTEN3M7qzvjTmFrDky3NurNrGgPjZsPXY06O0NE76tOAghgtsuijKkaXUwBa3L64TiN_bYFTI");'>
+                                    </div>
+                                </div>
+                                <div class="p-4 flex flex-col flex-1">
+                                    <p class="text-text-light dark:text-text-dark text-lg font-bold leading-normal">
+                                        Kimyasal Peeling</p>
+                                    <p
+                                        class="text-subtle-light dark:text-subtle-dark text-sm font-normal leading-normal mt-1 flex-1">
+                                        Cilt lekelerini, akneleri ve ince çizgileri azaltan yenileme işlemi.</p>
+                                    <button
+                                        class="mt-4 text-primary text-sm font-bold leading-normal self-start hover:underline">Detaylı
+                                        Bilgi</button>
+                                </div>
+                            </div>
+                            <div
+                                class="flex flex-col gap-3 pb-3 group rounded-lg overflow-hidden transform hover:-translate-y-1 transition-transform duration-300 ease-in-out shadow-sm hover:shadow-xl bg-background-light dark:bg-surface-dark">
+                                <div
+                                    class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-t-lg overflow-hidden">
+                                    <div class="w-full h-full bg-center bg-no-repeat bg-cover group-hover:scale-105 transition-transform duration-300"
+                                        data-alt="Close up of microneedling device on skin"
+                                        style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCUubprJn4SJfYcyC1X4Bv8W8-y8EphnuSGajJm2x98aDH4M4CMQZk0btuJczIA4pxjD4Fr7vMsuvOss9En60oa-MzK36-B82m03-2FRyq-trUIf63N6oTcRI5yKNH7IUfQaiiLxPJ53qn9q0JLM_kqPXIy3NVU6BQo07zbhUmAjE9Ovgz6Q3cPa86Y6yfLUyoPuUVAd0lsve0qPBvP7_Lj9_hEQ16NumyoZifhy08UouVHrLIx8SDyExETJFxiHF3B9VdAFY95DNg");'>
+                                    </div>
+                                </div>
+                                <div class="p-4 flex flex-col flex-1">
+                                    <p class="text-text-light dark:text-text-dark text-lg font-bold leading-normal">
+                                        Mezoterapi</p>
+                                    <p
+                                        class="text-subtle-light dark:text-subtle-dark text-sm font-normal leading-normal mt-1 flex-1">
+                                        Cildinize vitamin, mineral ve amino asit enjeksiyonu ile canlanma.</p>
+                                    <button
+                                        class="mt-4 text-primary text-sm font-bold leading-normal self-start hover:underline">Detaylı
+                                        Bilgi</button>
+                                </div>
+                            </div>
+                        </div>
+                    </main>
+                    <!-- Footer -->
+                    <footer
+                        class="flex flex-col gap-6 px-5 py-10 text-center @container border-t border-[#e7e1cf] dark:border-[#3a3321]">
+                        <div
+                            class="flex flex-wrap items-center justify-center gap-6 @[480px]:flex-row @[480px]:justify-around">
+                            <a class="text-[#9a864c] dark:text-[#c7bca5] text-base font-normal leading-normal min-w-40"
+                                href="index.html">Anasayfa</a>
+                            <a class="text-[#9a864c] dark:text-[#c7bca5] text-base font-normal leading-normal min-w-40"
+                                href="hakkimizda.html">Hakkımızda</a>
+                            <a class="text-[#9a864c] dark:text-[#c7bca5] text-base font-normal leading-normal min-w-40"
+                                href="hizmetlerimiz.html">Hizmetler</a>
+                            <a class="text-[#9a864c] dark:text-[#c7bca5] text-base font-normal leading-normal min-w-40"
+                                href="iletisim.html">İletişim</a>
+                        </div>
+                        <div class="flex flex-wrap justify-center gap-6">
+                            <a class="text-[#9a864c] dark:text-[#c7bca5] hover:text-primary dark:hover:text-primary"
+                                href="#">
+                                <svg fill="none" height="24" stroke="currentColor" stroke-linecap="round"
+                                    stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                                </svg>
+                            </a>
+                            <a class="text-[#9a864c] dark:text-[#c7bca5] hover:text-primary dark:hover:text-primary"
+                                href="#">
+                                <svg fill="none" height="24" stroke="currentColor" stroke-linecap="round"
+                                    stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <rect height="20" rx="5" ry="5" width="20" x="2" y="2"></rect>
+                                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                    <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+                                </svg>
+                            </a>
+                            <a class="text-[#9a864c] dark:text-[#c7bca5] hover:text-primary dark:hover:text-primary"
+                                href="#">
+                                <svg fill="none" height="24" stroke="currentColor" stroke-linecap="round"
+                                    stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M22 4s-.7 2.1-2 3.4c1.6 1.4 2.8 3.2 3 5.2-2.7-1.1-5.4-2.3-8-3.5-1.4 5.4-4.1 8-8 9.3 1.5-3.3 2.8-6.7 4.1-10-1.9-.5-4.1-1.2-6-2.2 3.4-1.2 6-2.3 9-3.3 1.1-2.2 2.3-4.5 3-6.8-1.1 2.3-2.2 4.6-3.3 6.8 3.4 1.2 6.8 2.4 10.2 3.6z">
+                                    </path>
+                                </svg>
+                            </a>
+                        </div>
+                        <p class="text-[#9a864c] dark:text-[#a8996b] text-base font-normal leading-normal">© 2023
+                            Medikal Estetik Merkezi. Tüm hakları saklıdır.</p>
+                    </footer>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>

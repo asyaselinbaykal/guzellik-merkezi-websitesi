@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+
+<html class="light" lang="tr">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Estetik Merkezi - Galeri</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ecb613",
+                        "background-light": "#fcfbf8",
+                        "background-dark": "#221d10",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings:
+                'FILL'0,
+                'wght'400,
+                'GRAD'0,
+                'opsz'24
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+    <div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden"
+        style='font-family: Manrope, "Noto Sans", sans-serif;'>
+        <div class="layout-container flex h-full grow flex-col">
+            <div class="px-4 md:px-10 lg:px-20 xl:px-40 flex flex-1 justify-center py-5">
+                <div class="layout-content-container flex flex-col max-w-7xl flex-1">
+                    <header
+                        class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#e7e1cf] dark:border-b-[#3a3529] px-10 py-3">
+                        <div class="flex items-center gap-4 text-[#1b180d] dark:text-white">
+                            <a href="index.html">
+                                <img src="assets/images/asb-klinik-logo.png.png" alt="ASB Klinik"
+                                    style="width:200px;height:auto;" />
+                            </a>
+                        </div>
+                        <div class="flex flex-1 justify-end gap-8">
+                            <div class="flex items-center gap-9">
+                                <a class="text-[#1b180d] dark:text-white text-sm font-medium leading-normal"
+                                    href="index.html">Anasayfa</a>
+                                <a class="text-[#1b180d] dark:text-white text-sm font-medium leading-normal"
+                                    href="hakkimizda.html">Hakkımızda</a>
+
+                                <a class="text-[#1b180d] dark:text-white text-sm font-medium leading-normal"
+                                    href="hizmetlerimiz.html">Hizmetler</a>
+                                <a class="text-primary text-sm font-bold leading-normal" href="galeri.html">Galeri</a>
+                                <a class="text-[#1b180d] dark:text-white text-sm font-medium leading-normal"
+                                    href="ekibimiz.html">Ekibimiz</a>
+                                <a class="text-[#1b180d] dark:text-white text-sm font-medium leading-normal"
+                                    href="islem-sonrasi-oneriler.html">İşlem Sonrası</a>
+                                <a class="text-[#1b180d] dark:text-white text-sm font-medium leading-normal"
+                                    href="iletisim.html">İletişim</a>
+                            </div>
+                            <button
+                                class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-[#1b180d] dark:text-white text-sm font-bold leading-normal tracking-[0.015em]">
+                                <span class="truncate">Randevu Al</span>
+                            </button>
+                        </div>
+                    </header>
+                    <main class="flex-grow">
+                        <div class="flex flex-wrap justify-between gap-3 p-4">
+                            <div class="flex min-w-72 flex-col gap-3">
+                                <p
+                                    class="text-[#1b180d] dark:text-[#f3f0e7] text-4xl font-black leading-tight tracking-[-0.033em]">
+                                    Galerimiz</p>
+                                <p class="text-[#9a864c] dark:text-[#a99d7e] text-base font-normal leading-normal">
+                                    Merkezimizin, öncesi &amp; sonrası sonuçlarımızın ve kullandığımız cihazların
+                                    görsellerine göz atın.</p>
+                            </div>
+                        </div>
+                        <div class="flex px-4 py-3">
+                            <div
+                                class="flex h-10 flex-1 items-center justify-center rounded-lg bg-[#f3f0e7] dark:bg-[#2c271a] p-1">
+                                <label
+                                    class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-background-light dark:has-[:checked]:bg-background-dark has-[:checked]:shadow-[0_0_4px_rgba(0,0,0,0.1)] has-[:checked]:text-[#1b180d] dark:has-[:checked]:text-white text-[#9a864c] dark:text-[#a99d7e] text-sm font-medium leading-normal transition-colors">
+                                    <span class="truncate">Merkezimiz</span>
+                                    <input checked="" class="invisible w-0" name="gallery-filter" type="radio"
+                                        value="Merkezimiz" />
+                                </label>
+                                <label
+                                    class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-background-light dark:has-[:checked]:bg-background-dark has-[:checked]:shadow-[0_0_4px_rgba(0,0,0,0.1)] has-[:checked]:text-[#1b180d] dark:has-[:checked]:text-white text-[#9a864c] dark:text-[#a99d7e] text-sm font-medium leading-normal transition-colors">
+                                    <span class="truncate">Öncesi &amp; Sonrası</span>
+                                    <input class="invisible w-0" name="gallery-filter" type="radio"
+                                        value="Öncesi &amp; Sonrası" />
+                                </label>
+                                <label
+                                    class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-background-light dark:has-[:checked]:bg-background-dark has-[:checked]:shadow-[0_0_4px_rgba(0,0,0,0.1)] has-[:checked]:text-[#1b180d] dark:has-[:checked]:text-white text-[#9a864c] dark:text-[#a99d7e] text-sm font-medium leading-normal transition-colors">
+                                    <span class="truncate">Cihazlarımız</span>
+                                    <input class="invisible w-0" name="gallery-filter" type="radio"
+                                        value="Cihazlarımız" />
+                                </label>
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-[repeat(auto-fit,minmax(158px,1fr))] gap-3 p-4">
+                            <div class="flex flex-col gap-3 group">
+                                <div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg overflow-hidden cursor-pointer transform transition-transform duration-300 group-hover:scale-105"
+                                    data-alt="Estetik merkezi bekleme salonu"
+                                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAbKo1iq8DU-vIIx2LL3EpVaJKKUxz4n90wMd7l4Eop8JL78PyiW6gtCjOUx9v9jC-BHFz28n_vUGNWJuZaybntWeqqWvis-b6NN2XhBmU0BY4I8vKt553-XbEvI3FcsziC0a54Nu-sXY5lKxzQrzqPDiYeYlNDZLd54gvXt73UpQit6jttx2W6sqP5KYEGh8Q66SH0HtlTz7wuZPIeg3oqCFMdytFZ9cBb2rHedBweyt677mY5wLLP5vF3cNv_TNdrp43rANGWxDQ");'>
+                                </div>
+                            </div>
+                            <div class="flex flex-col gap-3 group">
+                                <div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg overflow-hidden cursor-pointer transform transition-transform duration-300 group-hover:scale-105"
+                                    data-alt="Modern estetik merkezi tedavi odası"
+                                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBY0Q2q1sZcThGTpayl4VHLMAKLkc2-s-F3R-IZFw0bwMlM5Y54hm43hE8OdNRiXUUmK5sYIP5AeX0SwormtHanRE3GPVtSt_krVPGGm78Qap2sYXE0kfbJT1Oohd4qpehnrLrnb-RGHUYRsonOau1c3Tj4AT-EFbTz4AW-d6Jej8GXdfrI1Iuz3vNWyFyj2WooZFbPPD2EyPGEFkU9wwUzXOfst9VxDIS5evNQamVEg2D2AGUGLTUslmMsQN72VCLEjHUYbNGg3K0");'>
+                                </div>
+                            </div>
+                            <div class="flex flex-col gap-3 group">
+                                <div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg overflow-hidden cursor-pointer transform transition-transform duration-300 group-hover:scale-105"
+                                    data-alt="Lazer epilasyon öncesi ve sonrası"
+                                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDlRAFgKapgAQTA5gEc0NwLTVF5ujbVu2QhAL-KMbr4JppsEtSE9i6z2w0GYrjyYqR5ZknAct0SJcSZK5Fm9TwlvfN7SLcUIz49-Pu5ToWwz0jDnfQViaKeuVplEa4wx49srDu4Fpu8YenLCD89G7BwD9MuPugX9HxEMf9GlrmxgIYuYzsGYdC1HV5p2_rGa3FTP5d6ndJ7MW6oRV3YFmoRlPOlRq-ndQE_kyoWHNDOItdi-WcezgF76r6U0zT8hfl4ycf3h8TkZ90");'>
+                                </div>
+                            </div>
+                            <div class="flex flex-col gap-3 group">
+                                <div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg overflow-hidden cursor-pointer transform transition-transform duration-300 group-hover:scale-105"
+                                    data-alt="Cilt bakımı sonrası parlak cilt"
+                                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB0Efq6FHapfLgBDjjtAIYVER0q6PnwEUB17I0h7ZIAiv3Qe50LWTjs9WseBkUu1WFtviVECHTI9C2gNeRR4cUdPF-k-VeoBQx-vD0_u1BG3cJW8IRAfilvlCOAN06OlQzddkBpP_vl_W1AKdYUfUxlrssPRBYxO5x52QPPeyrr0EVj22vYnYtIC0YscMNYozFy9LKP0zMxDeLzQEr6VonXRZWio78ULQQPzgDMR6DN5uIdOb8_s_0xdXIhrbHUfiG_V0JmnFJDkgs");'>
+                                </div>
+                            </div>
+                            <div class="flex flex-col gap-3 group">
+                                <div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg overflow-hidden cursor-pointer transform transition-transform duration-300 group-hover:scale-105"
+                                    data-alt="Estetik merkezinde kullanılan teknolojik cihaz"
+                                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBrvdhG1KMIDtkslQfXpUQICcP8dI-MzKcMA2I2l6ETrq3Sl3U4CsTBpy6Gmm8c4AP3tPSwPw1NvXdRIDQ9ujDJHk8wNbyEiHeHlXTScYCIMOzWHywpIgJUUUT8-wbpsZsTTEKfHyIplrCv0FkRARIfr3d9hMkG3TWYHngwFSoF8tSo2riXnJhyGMdOybDYPoDPaLIiNjgSV4TsguU6zFEVXVJlpgqzjJpItX9VsvSpn4EWMvNdISCdrNXRs92J2Dc7GrAa01dfKds");'>
+                                </div>
+                            </div>
+                            <div class="flex flex-col gap-3 group">
+                                <div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg overflow-hidden cursor-pointer transform transition-transform duration-300 group-hover:scale-105"
+                                    data-alt="Estetik merkezi resepsiyon alanı"
+                                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBFxEcqSF7U13vyGRsATcxab3t85sG-DUtrU8DvfL0aLiHNv-O47VsUMQzXac2oHD2Gm40l74AGV7LCqjCuQvtrWxhuEKDH8lqZKhndyJXQZFLgLQ6aIGdINsblJW8OU1mlt1k1x4DIpxOKMFxk26y-zn3L72-7Jg45c-xauqi5vvMXovoIxZ8DJKt2fBtJ5Kd-V-9o6UHG8O46AtW5NApkSPDDY858koxW96nbnUITkWX1Netkx_1jbJs_d6360AqilPtADE-lfvs");'>
+                                </div>
+                            </div>
+                            <div class="flex flex-col gap-3 group">
+                                <div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg overflow-hidden cursor-pointer transform transition-transform duration-300 group-hover:scale-105"
+                                    data-alt="Botoks uygulaması öncesi ve sonrası"
+                                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC9eXvTi87Gfn9wrtNZZzVFl30dW3Ea7WbbTBaf7iHYuVCQFJrLFZu-3bhFHfAvsP2HM51D-lWfEqlWFyyfM3uKIbhu8Pl21okYuvF8fQepbFv2HsXTGlTWThuV1eS-qdZZrw-BVvyqR9ToMDoVMf8fSD3fcmD86YMiV9tGFizYapzDxFR1onzVTweV4_LBDUTdTakW6FkTrwYW9NdG23j8YWftfIRQwxLQev8IUN5x5lJ9lQuO8mRFZSKI5798-wM_DfDfZrKOvDc");'>
+                                </div>
+                            </div>
+                            <div class="flex flex-col gap-3 group">
+                                <div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg overflow-hidden cursor-pointer transform transition-transform duration-300 group-hover:scale-105"
+                                    data-alt="Cilt gençleştirme cihazı"
+                                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBDYRTPnSC7gJ0ytYVmqJz3n6eAvl2dxGy4_G93eMIYjxXbpZd3na_YIvddKXRgMdHp1Ko8su8qQpbC2KIxhCz5h7VyHYc05fzWzWJ5_Fw6RHR2WI5R7nyuDGKCexKBnTikM9KnkVrynn2ad6pTPgpfqI_SdMGnsf9mM_PhRrtu6pixhcQEb0QRZTM8VLCCnF_h0P2KdmMtsDdd-CjZ5xx5jbCvIqhlcqRo_9FRfJttRhkiLKwRJIXGHcFp-0JTkUKItpyYXX5GTmE");'>
+                                </div>
+                            </div>
+                            <div class="flex flex-col gap-3 group">
+                                <div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg overflow-hidden cursor-pointer transform transition-transform duration-300 group-hover:scale-105"
+                                    data-alt="Lüks tedavi koltuğu"
+                                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDhNxBAl-XqniU4OXroPdi3-U9jrM3Icj4CcOKDHI0ufNUUhSSQfy4sojNDqBey7r9BJXU3nP3M9IdBfsoUSVp0B09sUf__ed8UepAN0dwvUqjyLXl8kWwbqKipxkFJ0dwd8wUBp1lFVfM3RmCETVeF-4tJNgLmzGHzUZdREBNaXLdltz_hslvGvTna2WA3B04438LiiZfF-I0cxaqLI4Ss2JFvZMj8r9y8p2HR9c_-mIaDJXJbOFDt4waOCr-YplCwtlEL26ND1Ok");'>
+                                </div>
+                            </div>
+                            <div class="flex flex-col gap-3 group">
+                                <div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg overflow-hidden cursor-pointer transform transition-transform duration-300 group-hover:scale-105"
+                                    data-alt="Dudak dolgusu öncesi ve sonrası"
+                                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBZWQSMh7OqczQ2lLRmzaVN3NWzt9gtuXuucY794PNuHs1GAM84liuZHtAUINZkLrq4011iJj6BZ-JWUFQyKGy-lZJ0fZ3qFu9jAhqZH3LNqS8P_egkRgOnpmpxuO4PCmAnuDeqKV5lcDuCNqucBDvHbIh2RO9xBss3EHp4XDCHg7lbsDNXODVAJIL_6KHGrjmcMHMm_3fvvNRwoaobYzbBziLPi1lhTH3SOEgohoOrqoI4NnaWnFVhfOf0apubcij1pcDlXoYKzow");'>
+                                </div>
+                            </div>
+                            <div class="flex flex-col gap-3 group">
+                                <div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg overflow-hidden cursor-pointer transform transition-transform duration-300 group-hover:scale-105"
+                                    data-alt="Lazerle leke tedavisi cihazı"
+                                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAZkmzYrfVW9R18-itQ9GAMTNFSzkza2Aurpf0wHwBIQsFXMVlqL88vbcGY1gMeNu0sAffEx8T4vklMroyqgwL0srh_UOszwGy_SekEr5HWDgsrDqqR1ofglVw3pQCTFuh5EpQby7IWjWqHrSJQIKACa4YpjKqfl3Fu2l7a5NVTVg0RfDuNgaMuzXtmIrKfKg6yivi61C31pipxzEljb7e3YiHMvNjywQRm0wDspn5zM19yPJVgOA_oQKp3L_AYlb7qK1Z_Wb2bq_4");'>
+                                </div>
+                            </div>
+                            <div class="flex flex-col gap-3 group">
+                                <div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg overflow-hidden cursor-pointer transform transition-transform duration-300 group-hover:scale-105"
+                                    data-alt="Danışmanlık ve muayene odası"
+                                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBesH07EALL7QELKx1IuMR-nsLu9iGeqo8iWZY1-_BBSWBFGsb4ClK6R5RoYd1wvnsJ5ne5uRWDRVXwIhuvBKdoc3nqFU0VRH7mRfECqCo74PDnROUuig6gMBnl4Wkj5zSGOYSEwaH5G_AH2fAvZW2SIDJuu0HgXuk6WbVjTQLQxPuA0O025lKS6VLrH647yKG9hnwyNbHfOX6iN9cQvfZy_0OWarKxVpUrtznAnlGy_ccRyofA_nFOuYf98Nkx3oaa2Vgkc9oxweI");'>
+                                </div>
+                            </div>
+                        </div>
+                    </main>
+                    <!-- Footer -->
+                    <footer
+                        class="flex flex-col gap-6 px-5 py-10 text-center @container border-t border-[#e7e1cf] dark:border-[#3a3321]">
+                        <div
+                            class="flex flex-wrap items-center justify-center gap-6 @[480px]:flex-row @[480px]:justify-around">
+                            <a class="text-[#9a864c] dark:text-[#c7bca5] text-base font-normal leading-normal min-w-40"
+                                href="index.html">Anasayfa</a>
+                            <a class="text-[#9a864c] dark:text-[#c7bca5] text-base font-normal leading-normal min-w-40"
+                                href="hakkimizda.html">Hakkımızda</a>
+                            <a class="text-[#9a864c] dark:text-[#c7bca5] text-base font-normal leading-normal min-w-40"
+                                href="hizmetlerimiz.html">Hizmetler</a>
+                            <a class="text-[#9a864c] dark:text-[#c7bca5] text-base font-normal leading-normal min-w-40"
+                                href="iletisim.html">İletişim</a>
+                        </div>
+                        <div class="flex flex-wrap justify-center gap-6">
+                            <a class="text-[#9a864c] dark:text-[#c7bca5] hover:text-primary dark:hover:text-primary"
+                                href="#">
+                                <svg fill="none" height="24" stroke="currentColor" stroke-linecap="round"
+                                    stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                                </svg>
+                            </a>
+                            <a class="text-[#9a864c] dark:text-[#c7bca5] hover:text-primary dark:hover:text-primary"
+                                href="#">
+                                <svg fill="none" height="24" stroke="currentColor" stroke-linecap="round"
+                                    stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <rect height="20" rx="5" ry="5" width="20" x="2" y="2"></rect>
+                                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                    <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+                                </svg>
+                            </a>
+                            <a class="text-[#9a864c] dark:text-[#c7bca5] hover:text-primary dark:hover:text-primary"
+                                href="#">
+                                <svg fill="none" height="24" stroke="currentColor" stroke-linecap="round"
+                                    stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M22 4s-.7 2.1-2 3.4c1.6 1.4 2.8 3.2 3 5.2-2.7-1.1-5.4-2.3-8-3.5-1.4 5.4-4.1 8-8 9.3 1.5-3.3 2.8-6.7 4.1-10-1.9-.5-4.1-1.2-6-2.2 3.4-1.2 6-2.3 9-3.3 1.1-2.2 2.3-4.5 3-6.8-1.1 2.3-2.2 4.6-3.3 6.8 3.4 1.2 6.8 2.4 10.2 3.6z">
+                                    </path>
+                                </svg>
+                            </a>
+                        </div>
+                        <p class="text-[#9a864c] dark:text-[#a8996b] text-base font-normal leading-normal">© 2023
+                            Medikal Estetik Merkezi. Tüm hakları saklıdır.</p>
+                    </footer>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Lightbox Modal -->
+    <div class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 p-4 transition-opacity duration-300"
+        id="lightbox">
+        <div class="relative max-w-4xl max-h-full">
+            <img alt="Genişletilmiş Galeri Görseli" class="w-auto h-auto max-w-full max-h-[85vh] rounded-lg"
+                id="lightbox-img" src="" />
+            <button
+                class="absolute -top-4 -right-4 text-white bg-primary rounded-full p-1.5 hover:bg-primary/80 transition-colors"
+                id="close-lightbox">
+                <span class="material-symbols-outlined">close</span>
+            </button>
+            <button
+                class="absolute top-1/2 left-4 -translate-y-1/2 text-white bg-primary/70 rounded-full p-2 hover:bg-primary transition-colors"
+                id="prev-lightbox">
+                <span class="material-symbols-outlined">arrow_back_ios_new</span>
+            </button>
+            <button
+                class="absolute top-1/2 right-4 -translate-y-1/2 text-white bg-primary/70 rounded-full p-2 hover:bg-primary transition-colors"
+                id="next-lightbox">
+                <span class="material-symbols-outlined">arrow_forward_ios</span>
+            </button>
+        </div>
+    </div>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const galleryImages = document.querySelectorAll('.grid .group');
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImg = document.getElementById('lightbox-img');
+            const closeBtn = document.getElementById('close-lightbox');
+            const prevBtn = document.getElementById('prev-lightbox');
+            const nextBtn = document.getElementById('next-lightbox');
+
+            let currentIndex = 0;
+            let currentImages = [];
+
+            const openLightbox = (index) => {
+                currentImages = Array.from(galleryImages).map(g => g.querySelector('div').style
+                    .backgroundImage.slice(5, -2));
+                currentIndex = index;
+                lightboxImg.src = currentImages[currentIndex];
+                lightbox.classList.remove('hidden');
+                lightbox.classList.add('flex');
+                document.body.style.overflow = 'hidden';
+            };
+
+            const closeLightbox = () => {
+                lightbox.classList.add('hidden');
+                lightbox.classList.remove('flex');
+                document.body.style.overflow = '';
+            };
+
+            const showNext = () => {
+                currentIndex = (currentIndex + 1) % currentImages.length;
+                lightboxImg.src = currentImages[currentIndex];
+            };
+
+            const showPrev = () => {
+                currentIndex = (currentIndex - 1 + currentImages.length) % currentImages.length;
+                lightboxImg.src = currentImages[currentIndex];
+            };
+
+            galleryImages.forEach((img, index) => {
+                img.addEventListener('click', () => openLightbox(index));
+            });
+
+            closeBtn.addEventListener('click', closeLightbox);
+            nextBtn.addEventListener('click', showNext);
+            prevBtn.addEventListener('click', showPrev);
+
+            lightbox.addEventListener('click', (e) => {
+                if (e.target === lightbox) {
+                    closeLightbox();
+                }
+            });
+
+            document.addEventListener('keydown', (e) => {
+                if (!lightbox.classList.contains('hidden')) {
+                    if (e.key === 'Escape') closeLightbox();
+                    if (e.key === 'ArrowRight') showNext();
+                    if (e.key === 'ArrowLeft') showPrev();
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>

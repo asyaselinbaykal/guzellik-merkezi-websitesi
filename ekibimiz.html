@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+
+<html class="light" lang="tr">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Deneyimli Ekibimiz</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ecb613",
+                        "background-light": "#f8f8f6",
+                        "background-dark": "#221d10",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+    <div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden"
+        style='font-family: Manrope, "Noto Sans", sans-serif;'>
+        <div class="layout-container flex h-full grow flex-col">
+            <div class="px-4 md:px-10 lg:px-20 xl:px-40 flex flex-1 justify-center py-5">
+                <div class="layout-content-container flex flex-col max-w-7xl flex-1">
+                    <header
+                        class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#e7e1cf] dark:border-b-[#3a3529] px-10 py-3">
+                        <div class="flex items-center gap-4 text-[#1b180d] dark:text-white">
+                            <a href="index.html">
+                                <img src="assets/images/asb-klinik-logo.png.png" alt="ASB Klinik"
+                                    style="width:200px;height:auto;" />
+                            </a>
+                        </div>
+                        <div class="flex flex-1 justify-end gap-8">
+                            <div class="flex items-center gap-9">
+                                <a class="text-[#1b180d] dark:text-white text-sm font-medium leading-normal"
+                                    href="index.html">Anasayfa</a>
+                                <a class="text-[#1b180d] dark:text-white text-sm font-medium leading-normal"
+                                    href="hakkimizda.html">Hakkımızda</a>
+
+                                <a class="text-[#1b180d] dark:text-white text-sm font-medium leading-normal"
+                                    href="hizmetlerimiz.html">Hizmetler</a>
+                                <a class="text-[#1b180d] dark:text-white text-sm font-medium leading-normal"
+                                    href="galeri.html">Galeri</a>
+                                <a class="text-primary text-sm font-bold leading-normal"
+                                    href="ekibimiz.html">Ekibimiz</a>
+                                <a class="text-[#1b180d] dark:text-white text-sm font-medium leading-normal"
+                                    href="islem-sonrasi-oneriler.html">İşlem Sonrası</a>
+                                <a class="text-[#1b180d] dark:text-white text-sm font-medium leading-normal"
+                                    href="iletisim.html">İletişim</a>
+                            </div>
+                            <button
+                                class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-[#1b180d] dark:text-white text-sm font-bold leading-normal tracking-[0.015em]">
+                                <span class="truncate">Randevu Al</span>
+                            </button>
+                        </div>
+                    </header>
+                    <div class="flex flex-wrap justify-center gap-3 p-4 mb-8">
+                        <h1
+                            class="text-4xl font-bold leading-tight tracking-tighter text-center text-gray-800 dark:text-white md:text-5xl">
+                            Deneyimli Ekibimiz</h1>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 p-4">
+                        <div
+                            class="flex flex-col gap-4 rounded-xl bg-white dark:bg-background-dark/50 shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden group">
+                            <div class="w-full h-80 bg-center bg-no-repeat bg-cover"
+                                data-alt="Dr. Ayşe Yılmaz'ın profesyonel portre fotoğrafı"
+                                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDDJEAM_85XJINokZa_ppEyZAhRGzS230FrFqQQwUdgWFTudHGnzEAZ_NKBBOiAd_fbTY04blNghAqD_WnDZpLbjYajfnRTFzhZgAdAtkf0l6J5gdPYn_V6JUG0TlQJBH0SFHl9kmHBESegQu9-I1BeCYPREUaLSlao-avt-4PdqYvTPMNYo1AGSxvcBRyJja2-r0usBAhKSumYwrwCZNB_wjf_47lRzM9a4t4n5Fxyv_tWf4U_QD0ewKviyKTYLFal7Kjs6aoK7j8");'>
+                            </div>
+                            <div class="p-6 flex flex-col flex-grow">
+                                <h2 class="text-xl font-semibold text-gray-800 dark:text-white">Dr. Ayşe Yılmaz</h2>
+                                <p class="text-primary font-medium mb-3">Medikal Estetik Hekimi</p>
+                                <p class="text-gray-600 dark:text-gray-300 text-sm mb-4 flex-grow">
+                                    Dr. Yılmaz, medikal estetik alanında 10 yıllık deneyime sahiptir ve özellikle dolgu
+                                    ve botoks uygulamalarında uzmanlaşmıştır.
+                                </p>
+                                <a class="inline-flex items-center justify-center px-4 py-2 mt-auto text-sm font-medium text-white bg-primary rounded-lg hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary dark:focus:ring-offset-background-dark transition-colors"
+                                    href="#">
+                                    Detaylı Bilgi
+                                    <span class="material-symbols-outlined ml-2 text-base">arrow_forward</span>
+                                </a>
+                            </div>
+                        </div>
+                        <div
+                            class="flex flex-col gap-4 rounded-xl bg-white dark:bg-background-dark/50 shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden group">
+                            <div class="w-full h-80 bg-center bg-no-repeat bg-cover"
+                                data-alt="Dr. Ahmet Çelik'in profesyonel portre fotoğrafı"
+                                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBNT44xgmy-nSAj44RV_1ekxSmV_dEfM0l6Y1FaCqORzQxwei0RQTrLDn4dbcSQPTema-w5vK-Ux9XaXVqe1WbQ4WMObOFbempjmnWmoRB1-eKHmHStnYttI4cva1r9mVP_FAOFp4MsqeX84ihdjVoVo0TSgbpigg5rc2cC--DqdsCVKY49EtTh9ftXYkrwpd_83gBnm6mwkPyDFg6UTL7TSkAMFD4HKDk-YYwqUgdjPqWWZw0YqGOhIA964U-_Qyib9UotyZgimE4");'>
+                            </div>
+                            <div class="p-6 flex flex-col flex-grow">
+                                <h2 class="text-xl font-semibold text-gray-800 dark:text-white">Dr. Ahmet Çelik</h2>
+                                <p class="text-primary font-medium mb-3">Plastik Cerrah</p>
+                                <p class="text-gray-600 dark:text-gray-300 text-sm mb-4 flex-grow">Dr. Çelik, rinoplasti
+                                    ve meme estetiği konularında Türkiye'nin önde gelen cerrahlarındandır.</p>
+                                <a class="inline-flex items-center justify-center px-4 py-2 mt-auto text-sm font-medium text-white bg-primary rounded-lg hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary dark:focus:ring-offset-background-dark transition-colors"
+                                    href="#">
+                                    Detaylı Bilgi
+                                    <span class="material-symbols-outlined ml-2 text-base">arrow_forward</span>
+                                </a>
+                            </div>
+                        </div>
+                        <div
+                            class="flex flex-col gap-4 rounded-xl bg-white dark:bg-background-dark/50 shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden group">
+                            <div class="w-full h-80 bg-center bg-no-repeat bg-cover"
+                                data-alt="Dr. Fatma Şahin'in profesyonel portre fotoğrafı"
+                                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCXs6rqAsn0Wqpy0QtoFBsqtMW5l2DcOx41qvM43Nb315AGa3u9pz2DMAE4jfggsZspgniF3j_Ada1nAGVfCeLiMplkeItQAaeZFe36-Zn4JsH3JBZO7-U31bhalRDuy0efWdEvb0eSeDPdBUiWiCGpwZtRw3vikNqr2ow1__lPPjiXIJefxXLEwaltWMYZ3C7K-tXM1Tj3Vl8aFnstgfzNw1_rvLwqotcViiBGFo_GAE1DDnXBQXMi0ip0IuxwC_RTkOUPJ9ci6M0");'>
+                            </div>
+                            <div class="p-6 flex flex-col flex-grow">
+                                <h2 class="text-xl font-semibold text-gray-800 dark:text-white">Dr. Fatma Şahin</h2>
+                                <p class="text-primary font-medium mb-3">Dermatolog</p>
+                                <p class="text-gray-600 dark:text-gray-300 text-sm mb-4 flex-grow">Dr. Şahin, cilt
+                                    gençleştirme ve leke tedavisi konularında yenilikçi yöntemler uygulamaktadır.</p>
+                                <a class="inline-flex items-center justify-center px-4 py-2 mt-auto text-sm font-medium text-white bg-primary rounded-lg hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary dark:focus:ring-offset-background-dark transition-colors"
+                                    href="#">
+                                    Detaylı Bilgi
+                                    <span class="material-symbols-outlined ml-2 text-base">arrow_forward</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Footer -->
+                    <footer
+                        class="flex flex-col gap-6 px-5 py-10 text-center @container border-t border-[#e7e1cf] dark:border-[#3a3321]">
+                        <div
+                            class="flex flex-wrap items-center justify-center gap-6 @[480px]:flex-row @[480px]:justify-around">
+                            <a class="text-[#9a864c] dark:text-[#c7bca5] text-base font-normal leading-normal min-w-40"
+                                href="index.html">Anasayfa</a>
+                            <a class="text-[#9a864c] dark:text-[#c7bca5] text-base font-normal leading-normal min-w-40"
+                                href="hakkimizda.html">Hakkımızda</a>
+                            <a class="text-[#9a864c] dark:text-[#c7bca5] text-base font-normal leading-normal min-w-40"
+                                href="hizmetlerimiz.html">Hizmetler</a>
+                            <a class="text-[#9a864c] dark:text-[#c7bca5] text-base font-normal leading-normal min-w-40"
+                                href="iletisim.html">İletişim</a>
+                        </div>
+                        <div class="flex flex-wrap justify-center gap-6">
+                            <a class="text-[#9a864c] dark:text-[#c7bca5] hover:text-primary dark:hover:text-primary"
+                                href="#">
+                                <svg fill="none" height="24" stroke="currentColor" stroke-linecap="round"
+                                    stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                                </svg>
+                            </a>
+                            <a class="text-[#9a864c] dark:text-[#c7bca5] hover:text-primary dark:hover:text-primary"
+                                href="#">
+                                <svg fill="none" height="24" stroke="currentColor" stroke-linecap="round"
+                                    stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <rect height="20" rx="5" ry="5" width="20" x="2" y="2"></rect>
+                                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                    <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+                                </svg>
+                            </a>
+                            <a class="text-[#9a864c] dark:text-[#c7bca5] hover:text-primary dark:hover:text-primary"
+                                href="#">
+                                <svg fill="none" height="24" stroke="currentColor" stroke-linecap="round"
+                                    stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M22 4s-.7 2.1-2 3.4c1.6 1.4 2.8 3.2 3 5.2-2.7-1.1-5.4-2.3-8-3.5-1.4 5.4-4.1 8-8 9.3 1.5-3.3 2.8-6.7 4.1-10-1.9-.5-4.1-1.2-6-2.2 3.4-1.2 6-2.3 9-3.3 1.1-2.2 2.3-4.5 3-6.8-1.1 2.3-2.2 4.6-3.3 6.8 3.4 1.2 6.8 2.4 10.2 3.6z">
+                                    </path>
+                                </svg>
+                            </a>
+                        </div>
+                        <p class="text-[#9a864c] dark:text-[#a8996b] text-base font-normal leading-normal">© 2023
+                            Medikal Estetik Merkezi. Tüm hakları saklıdır.</p>
+                    </footer>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

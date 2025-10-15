@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+
+<html class="light" lang="tr">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Hakkımızda - Estetik Merkezi</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ecb613",
+                        "background-light": "#f8f8f6",
+                        "background-dark": "#221d10",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings:
+                'FILL'0,
+                'wght'400,
+                'GRAD'0,
+                'opsz'24
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+    <div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden"
+        style='font-family: Manrope, "Noto Sans", sans-serif;'>
+        <div class="layout-container flex h-full grow flex-col">
+            <div class="px-4 md:px-10 lg:px-20 xl:px-40 flex flex-1 justify-center py-5">
+                <div class="layout-content-container flex flex-col max-w-7xl flex-1">
+                    <header
+                        class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#e7e1cf] dark:border-b-[#3a3529] px-10 py-3">
+                        <div class="flex items-center gap-4 text-[#1b180d] dark:text-white">
+                            <a href="index.html">
+                                <img src="assets/images/asb-klinik-logo.png.png" alt="ASB Klinik"
+                                    style="width:200px;height:auto;" />
+                            </a>
+                        </div>
+                        <div class="flex flex-1 justify-end gap-8">
+                            <div class="flex items-center gap-9">
+                                <a class="text-[#1b180d] dark:text-white text-sm font-medium leading-normal"
+                                    href="index.html">Anasayfa</a>
+                                <a class="text-primary text-sm font-bold leading-normal"
+                                    href="hakkimizda.html">Hakkımızda</a>
+
+                                <a class="text-[#1b180d] dark:text-white text-sm font-medium leading-normal"
+                                    href="hizmetlerimiz.html">Hizmetler</a>
+                                <a class="text-[#1b180d] dark:text-white text-sm font-medium leading-normal"
+                                    href="galeri.html">Galeri</a>
+                                <a class="text-[#1b180d] dark:text-white text-sm font-medium leading-normal"
+                                    href="ekibimiz.html">Ekibimiz</a>
+                                <a class="text-[#1b180d] dark:text-white text-sm font-medium leading-normal"
+                                    href="islem-sonrasi-oneriler.html">İşlem Sonrası</a>
+                                <a class="text-[#1b180d] dark:text-white text-sm font-medium leading-normal"
+                                    href="iletisim.html">İletişim</a>
+                            </div>
+                            <button
+                                class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-[#1b180d] dark:text-white text-sm font-bold leading-normal tracking-[0.015em]">
+                                <span class="truncate">Randevu Al</span>
+                            </button>
+                        </div>
+                    </header>
+                    <main class="flex flex-col gap-10 py-10">
+                        <div class="flex flex-wrap justify-between gap-3 p-4">
+                            <p
+                                class="text-[#1b180d] dark:text-white text-4xl font-black leading-tight tracking-[-0.033em] min-w-72">
+                                Hakkımızda</p>
+                        </div>
+                        <div class="p-4">
+                            <div class="flex flex-col md:flex-row items-stretch justify-between gap-8 rounded-lg">
+                                <div class="flex flex-col gap-2 flex-[1_1_0%]">
+                                    <p class="text-[#1b180d] dark:text-white text-2xl font-bold leading-tight">Kuruluş
+                                        Hikayemiz</p>
+                                    <p class="text-[#9a864c] dark:text-gray-400 text-base font-normal leading-relaxed">
+                                        Merkezimizin kuruluş hikayesini, tutkumuzu ve bağlılığımızı anlatan kısa bir
+                                        anlatı. Estetik ve güzellik alanında en son teknolojileri ve uzman kadromuzla
+                                        hizmet vererek, danışanlarımızın kendilerini daha iyi hissetmelerini sağlamak
+                                        amacıyla yola çıktık. Her bireyin eşsiz güzelliğini ortaya çıkarmak için kişiye
+                                        özel çözümler sunuyoruz.</p>
+                                </div>
+                                <div class="w-full bg-center bg-no-repeat aspect-square md:aspect-auto bg-cover rounded-lg flex-1"
+                                    data-alt="Clinic's welcoming and modern interior"
+                                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAt4BL5-E5bvJdhAuvDoj96uYoPKDVF17HPk7HVfTr-K082RafKwq_gmqP6ZMOmtmf69myZNPL5pfzv74Nd4QC4Xb8KSv6OzAtG1mdtmJkCj8TWEYwmpWoiLc2LL7mrV_UEt3RT_noHY17SNapuWirT0W9st-AcoIrghMRkd8DeyrivFClhuMffnyBerFYGQc9On06pVA3ef3JWkuXZPgZ0VTrkJ7audENBogXz6JB7Ya1A28qoPqhWO4GsH6fW7JZngl5QHrKGRbA");'>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <h2
+                                class="text-[#1b180d] dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">
+                                Vizyonumuz ve Misyonumuz</h2>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 p-4">
+                                <div
+                                    class="flex flex-1 gap-4 rounded-lg border border-[#e7e1cf] dark:border-[#3a3529] bg-background-light dark:bg-background-dark p-6 flex-col">
+                                    <div class="text-[#1b180d] dark:text-white">
+                                        <span class="material-symbols-outlined"
+                                            style="font-size: 28px;">visibility</span>
+                                    </div>
+                                    <div class="flex flex-col gap-1">
+                                        <h2 class="text-[#1b180d] dark:text-white text-lg font-bold leading-tight">
+                                            Vizyonumuz</h2>
+                                        <p
+                                            class="text-[#9a864c] dark:text-gray-400 text-base font-normal leading-relaxed">
+                                            Medikal estetik alanında hedeflerimiz ve beklentilerimiz hakkında ileriye
+                                            dönük bir açıklama. Sektörde yeniliklerin öncüsü olmak ve uluslararası
+                                            standartlarda hizmet sunarak en çok tercih edilen estetik merkezi olmaktır.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div
+                                    class="flex flex-1 gap-4 rounded-lg border border-[#e7e1cf] dark:border-[#3a3529] bg-background-light dark:bg-background-dark p-6 flex-col">
+                                    <div class="text-[#1b180d] dark:text-white">
+                                        <span class="material-symbols-outlined"
+                                            style="font-size: 28px;">track_changes</span>
+                                    </div>
+                                    <div class="flex flex-col gap-1">
+                                        <h2 class="text-[#1b180d] dark:text-white text-lg font-bold leading-tight">
+                                            Misyonumuz</h2>
+                                        <p
+                                            class="text-[#9a864c] dark:text-gray-400 text-base font-normal leading-relaxed">
+                                            Merkezimizin amacını, hasta bakımına yaklaşımını ve temel değerlerini
+                                            tanımlayan bir açıklama. Güvenilir, etik ve hasta odaklı bir yaklaşımla, her
+                                            danışanımızın estetik beklentilerini en üst düzeyde karşılamaktır.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <h2
+                                class="text-[#1b180d] dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">
+                                Sertifikalarımız ve Başarılarımız</h2>
+                            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4 p-4">
+                                <div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg transition-transform duration-300 hover:scale-105"
+                                    data-alt="Certificate of Excellence"
+                                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCOlvts9AcqSDiueTTBtnLqBvEIIDCHoiZ9x8Vv6MNelIk1ewVqwmeYahq4q8pdGd43tKlKXXTh4UEjvThq3JIUjvHHkSUb0jCX0hZVJHJGNWETfAPnoWd251Ld2ko5tPXVhKGZ-EzFeBDZ5iWWTyDl-b6_JJHDo3HEPTGqU2-6C2UFhMxlfVWBlLP34mTi-7OiKU92YzH3NWshEWD4Ym8qVpw40oY6ooVIaEo38ZKCbmA6kIFg03g4Z-jtq9ZVFZBSmeLATFymV6I");'>
+                                </div>
+                                <div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg transition-transform duration-300 hover:scale-105"
+                                    data-alt="Advanced Training Diploma"
+                                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA2TrAe4z8DnqjwkBwT0N5ftzvDRTf3PJsaFj6_D21bXtcFIP5iQ-34JEVRL66D-5pxqoDeU5p-Eyd4C7LeQIIfq7xNPAvfivhOF2iOIVqIx1j8YzOt_VHPma_UjnmSbxY16uLW2ITUvZFwZCjoLRi9Udn0f3MrIHkzhakEoKF3otBeIwkMS3xRvn9Gexzh4-puszQg5ckft80-Q4C5bibSu6GfPCP0Pr2gE9IhOcV3JYdH7zarw2cjvdiDaR6C-zbKYUMk9wU0wIk");'>
+                                </div>
+                                <div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg transition-transform duration-300 hover:scale-105"
+                                    data-alt="Medical Aesthetics Award"
+                                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDs_Lw_OK-kDUrAGDgBk0dMAk668o2cnzncoT06nT6JXYyTWE3HPdXi5_KcIJuR7pbLRAhYvsYIzuFaOqupSxc6NlqNRoA_YgpDW4OPcK0D4nIiyVfKoUFGc52a13eB4cv_oqI5j75VckiEZNQPgLTLiZlukamBKkxyTLlFzkslRZVZuUlgAk-hufhrKlRXOx93FeiyEn_pqgvQDfSfuXRIh9EdeCv3sTcUABywXUWpn9nQthgA7pSbCAEDDReQgE06hF6SN785SVU");'>
+                                </div>
+                                <div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-lg transition-transform duration-300 hover:scale-105"
+                                    data-alt="Specialization Certificate"
+                                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBgjEGqMXXgJh5tJUTZ_NjuwJKmqieH_mUisStjQDQjuAJ4uV1KEARxgjDCDZdUK5WxemAopC7NVyLPNH3c7qwiBOsgi9qt6vS9SM51E2y_0selvaqq4xf0EknmDvhyW45WPCmxLbTsOIwAT7bSkQa1YSW_KsGvCK2q3kuYumm9oewB5RDQYgGDQ_u4p_zYGOKhXkj1UBgJOdN3IFVyFbVQdAd46rcye0ffIL4tfs2WMp7BJPHhFXuAc4599NmpNYemsbU3PGFIs6k");'>
+                                </div>
+                            </div>
+                        </div>
+                    </main>
+                    <!-- Footer -->
+                    <footer
+                        class="flex flex-col gap-6 px-5 py-10 text-center @container border-t border-[#e7e1cf] dark:border-[#3a3321]">
+                        <div
+                            class="flex flex-wrap items-center justify-center gap-6 @[480px]:flex-row @[480px]:justify-around">
+                            <a class="text-[#9a864c] dark:text-[#c7bca5] text-base font-normal leading-normal min-w-40"
+                                href="index.html">Anasayfa</a>
+                            <a class="text-[#9a864c] dark:text-[#c7bca5] text-base font-normal leading-normal min-w-40"
+                                href="hakkimizda.html">Hakkımızda</a>
+                            <a class="text-[#9a864c] dark:text-[#c7bca5] text-base font-normal leading-normal min-w-40"
+                                href="hizmetlerimiz.html">Hizmetler</a>
+                            <a class="text-[#9a864c] dark:text-[#c7bca5] text-base font-normal leading-normal min-w-40"
+                                href="iletisim.html">İletişim</a>
+                        </div>
+                        <div class="flex flex-wrap justify-center gap-6">
+                            <a class="text-[#9a864c] dark:text-[#c7bca5] hover:text-primary dark:hover:text-primary"
+                                href="#">
+                                <svg fill="none" height="24" stroke="currentColor" stroke-linecap="round"
+                                    stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                                </svg>
+                            </a>
+                            <a class="text-[#9a864c] dark:text-[#c7bca5] hover:text-primary dark:hover:text-primary"
+                                href="#">
+                                <svg fill="none" height="24" stroke="currentColor" stroke-linecap="round"
+                                    stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <rect height="20" rx="5" ry="5" width="20" x="2" y="2"></rect>
+                                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                    <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+                                </svg>
+                            </a>
+                            <a class="text-[#9a864c] dark:text-[#c7bca5] hover:text-primary dark:hover:text-primary"
+                                href="#">
+                                <svg fill="none" height="24" stroke="currentColor" stroke-linecap="round"
+                                    stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M22 4s-.7 2.1-2 3.4c1.6 1.4 2.8 3.2 3 5.2-2.7-1.1-5.4-2.3-8-3.5-1.4 5.4-4.1 8-8 9.3 1.5-3.3 2.8-6.7 4.1-10-1.9-.5-4.1-1.2-6-2.2 3.4-1.2 6-2.3 9-3.3 1.1-2.2 2.3-4.5 3-6.8-1.1 2.3-2.2 4.6-3.3 6.8 3.4 1.2 6.8 2.4 10.2 3.6z">
+                                    </path>
+                                </svg>
+                            </a>
+                        </div>
+                        <p class="text-[#9a864c] dark:text-[#a8996b] text-base font-normal leading-normal">© 2023
+                            Medikal Estetik Merkezi. Tüm hakları saklıdır.</p>
+                    </footer>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
